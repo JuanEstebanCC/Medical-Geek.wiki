@@ -5,7 +5,8 @@ Welcome to the Medical-Geek wiki!
 
 <hr/>
 **Contribuidores:**
-<br/>
+
+<br/><br/>
 Diego<br/>
 Esteban Cifuentes<br/>
 Sebastian<br/>
