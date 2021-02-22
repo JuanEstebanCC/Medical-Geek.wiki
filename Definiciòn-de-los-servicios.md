@@ -1,3 +1,4 @@
+<h1> General <h1/>
 <table>
 <tr>
 <td>
@@ -25,9 +26,12 @@ POST
 /signup
 </td>
 <td>
-nombre <br/>
-correo <br/>
-contrasena
+full_name <br/>
+email <br/>
+password <br/>
+photo <br/>
+usertype <br/>
+specialization
 </td>
 </tr>
 
@@ -42,41 +46,41 @@ GET
 /login
 </td>
 <td>
-tipo_usuario <br/>
-correo <br/>
-contrasena 
+email <br/>
+password <br/>
+usertype 
 </td>
 </tr>
+
 
 <tr>
 <td>
 GET
 </td>
 <td>
-/login
+/chats
 </td>
 <td>
-/login
+/chats 
 </td>
 <td>
-tipo_usuario <br/>
-correo <br/>
-contrasena 
+email<br/>
+<br/>
 </td>
 </tr>
 
 <tr>
 <td>
-GET
+POST
 </td>
 <td>
-/login
+/signup
 </td>
 <td>
-/login
+/new_chat
 </td>
 <td>
-tipo_usuario <br/>
+email <br/>
 correo <br/>
 contrasena 
 </td>
