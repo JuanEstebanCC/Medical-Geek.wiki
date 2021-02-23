@@ -55,8 +55,7 @@ usertype
 
 <tr>
 <td>
-GET
-</td>
+GET</td>
 <td>
 /chats
 </td>
@@ -88,41 +87,36 @@ contrasena
 
 <tr>
 <td>
-GET
-</td>
+DELETE</td>
 <td>
 /login
 </td>
 <td>
-/login
+/chats/:id
+</td>
+<td></td>
+</tr>
+
+
+<tr>
+<td>
+PUT
 </td>
 <td>
-tipo_usuario <br/>
-correo <br/>
-contrasena 
+/chats
+</td>
+<td>
+/new_message/:id
+</td>
+<td>
+author (full_name) <br>
+message
 </td>
 </tr>
 
 <tr>
 <td>
-GET
-</td>
-<td>
-/login
-</td>
-<td>
-/login
-</td>
-<td>
-tipo_usuario <br/>
-correo <br/>
-contrasena 
-</td>
-</tr>
 
-<tr>
-<td>
-GET
 </td>
 <td>
 /login
